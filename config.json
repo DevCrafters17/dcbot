@@ -1,0 +1,20 @@
+{
+  "panel": {
+    "title": "Support Panel",
+    "description": "Click a button to open a ticket.",
+    "color": 3447003,
+    "footer": "Powered by SELFBIT",
+    "types": [
+      { "key": "general", "label": "General", "emoji": "📩" },
+      { "key": "report",  "label": "Report",  "emoji": "🚨" },
+      { "key": "staff",   "label": "Staff",   "emoji": "<:staff:123456789012345678>" }
+    ]
+  },
+  "ticket": {
+    "category_name": "Tickets",
+    "staff_role_ids": [111111111111111111, 222222222222222222],
+    "mention_staff_on_open": true,
+    "channel_name_format": "ticket-{num:04d}-{user}",
+    "initial_message": "Thanks for opening a ticket! A team member will be with you shortly."
+  }
+}
